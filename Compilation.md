@@ -1,8 +1,8 @@
 <h2>Prerequisite</h2>
-Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost. GCC complier >4.7 or clang (but only on Linux so far).<br />
+Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost. GCC complier >=4.8 or clang (but only on Linux so far).<br />
 In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br />
 <br />
-On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.7 (type "sudo port install gcc48"), boost, and other tools.<br />
+On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools.<br />
 
 
 <h2>Configure and Compile</h2>
