@@ -3,7 +3,7 @@ Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost. GCC complier 
 In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br />
 <br />
 On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools.<br />
-**Please be aware that there are some issues on Mavericks that prevents from using macports' gcc and boost with the system's libc++.**<br /><br />
+**Please be aware that there are some issues on Mavericks that prevents from using macports' boost. The quickest fix is to build boost from its source using gcc. Note however that one needs to fix-include cdefs.h as noted on http://trac.macports.org/ticket/41033.**<br /><br />
 
 
 <h2>Configure and Compile</h2>
