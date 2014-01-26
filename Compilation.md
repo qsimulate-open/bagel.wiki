@@ -24,7 +24,7 @@ then configure. Most likely old compilers won't work as bagel requires the C++11
 > ../configure 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
 
 <b>If you are a developer</b>, please make sure that your code can be compiled with
->../configure 'CXXFLAGS=-Wall -Wno-sign-compare -Wno-unused -Werror -O0 -g' 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
+>../configure 'CXXFLAGS=-Wall -Wno-sign-compare -Wno-unused-function -Werror -O0 -g' 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
 
 Useful configure options:
 > <strong>--with-mpi</strong>    turns on MPI (automatically detect mpicxx etc from PATH). Can specify your MPI implementation.<br />
@@ -34,7 +34,7 @@ Useful configure options:
 > <strong>--with-libxc</strong>   turn on the interface to libxc.
 
 Here is an example (the release build on the Shiozaki group's cluster):
->../configure 'CXXFLAGS=-DNDEBUG -Wall -Wno-sign-compare -Wno-unused -Werror -O3 -mavx' '--with-mpi=openmpi' '--enable-mkl' '--with-include=-I/opt/intel/composerxe/mkl/include' '--enable-scalapack' '--enable-static' '-disable-shared'
+>../configure 'CXXFLAGS=-DNDEBUG -Wall -Wno-sign-compare -Wno-unused-function -Werror -O3 -mavx' '--with-mpi=openmpi' '--enable-mkl' '--with-include=-I/opt/intel/composerxe/mkl/include' '--enable-scalapack' '--enable-static' '-disable-shared'
 
 Finally you compile (or bake) BAGEL. This step can take some time.
 > make -j4<br />
