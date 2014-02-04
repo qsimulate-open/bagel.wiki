@@ -52,8 +52,8 @@ You are set!
 <h3>LIBINT</h3>
 BAGEL can use [the LIBINT library](http://sourceforge.net/p/libint/home/) by Edward Valeev (Virginia Tech). Although BAGEL's ERI is competitive, LIBINT is more efficient for gradient integrals than the native code in BAGEL (due to our laziness!).
 
-LIBINT should be compiled with following options. Note that you might need to specify library and include paths as well.
-> '--enable-eri=1' '--enable-eri3=1' '--enable-eri2=1' '--with-max-am=6' '--with-cartgauss-ordering=bagel' '--enable-contracted-ints' '--with-cxx-optflags=-O2' '--with-cxx=g++' '--enable-shared' '--disable-static'
+LIBINT should be compiled with following options (Please see [the Libint Wiki](https://github.com/evaleev/libint/wiki#wiki-bagel) for details). Note that you might need to specify library and include paths as well.
+> '--with-max-am=4' '--with-eri3-max-am=6' '--with-eri2-max-am=6' '--enable-eri3=1' '-enable-eri=1' '--enable-eri2=1' '--disable-unrolling' '--enable-generic-code' '--enable-contracted-ints' '--with-cartgauss-ordering=bagel'
 
 On the BAGEL side, you need to configure with
 > 'CXXFLAGS=-DLIBINT_INTERFACE -L/usr/local/libint/2.0.x-stable/lib -lint2'
@@ -61,4 +61,4 @@ On the BAGEL side, you need to configure with
 You also need to have include paths (append the following to --with-include when you configure BAGEL)
 > -I/usr/local/libint/2.0.x-stable/include/libint2 -I/usr/local/libint/2.0.x-stable/include
 
-(latest LIBINT built: 2.0.3, Revision 644)
+(latest LIBINT built: 2.0.4, as of 3/3/2014)
