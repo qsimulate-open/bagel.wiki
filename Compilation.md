@@ -61,4 +61,5 @@ On the BAGEL side, you need to configure with
 You also need to have include paths (append the following to --with-include when you configure BAGEL)
 > -I/usr/local/libint/2.0.x-stable/include/libint2 -I/usr/local/libint/2.0.x-stable/include
 
-(latest LIBINT built: 2.0.4, as of 3/3/2014)
+Latest LIBINT tested: 2.0.5 
+evaleev/libint@b676c9056646fcc1777c6f0456b2a9438f9d2729
