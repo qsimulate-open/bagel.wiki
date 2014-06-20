@@ -2,8 +2,8 @@
 Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost >= 1.53. GCC complier >=4.8 or clang (but only on Linux so far).<br />
 In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br />
 <br />
-On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools.<br />
-**Please be aware that there are some issues on Mavericks that prevent from using macports' boost. The quickest fix is to build boost from its source using gcc. Note in addition that one needs to fix-include cdefs.h as noted on http://trac.macports.org/ticket/41033.**<br /><br />
+On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools. Please be aware that there are some issues on Mavericks that prevent from using macports' boost. The quickest fix is to build boost from its source using gcc. Note in addition that one needs to fix-include cdefs.h as noted on http://trac.macports.org/ticket/41033.<br /><br />
+**Now CBLAS is required. The include path to cblas.h (or mkl_cblas.h) has to be included when you configure BAGEL.**<br /><br />
 
 
 <h2>Configure and Compile</h2>
@@ -22,6 +22,8 @@ then create an object directory where you compile the program
 
 then configure. Most likely old compilers won't work as bagel requires the C++11 standard. In addition, we need an appropriate flag to link boost (version >=1.53) and BLAS/Lapack libraries. A minimal set of configure options is:
 > ../configure 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
+
+Most likely you need to add **'--with-include=-I/usr/path/to/cblas'**
 
 <b>If you are a developer</b>, please make sure that your code can be compiled with
 >../configure 'CXXFLAGS=-Wall -Wno-sign-compare -Wno-unused-function -Werror -O0 -g' 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
