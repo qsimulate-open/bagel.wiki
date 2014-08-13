@@ -55,13 +55,15 @@ You are set!
 BAGEL can use [the LIBINT library](http://sourceforge.net/p/libint/home/) by Edward Valeev (Virginia Tech). Although BAGEL's ERI is competitive, LIBINT is more efficient for gradient integrals than the native code in BAGEL (due to our laziness!).
 
 LIBINT should be compiled with following options (Please see [the Libint Wiki](https://github.com/evaleev/libint/wiki#wiki-bagel) for details). Note that you might need to specify library and include paths as well.
-> '--with-max-am=4' '--with-eri3-max-am=6' '--with-eri2-max-am=6' '--enable-eri3=1' '-enable-eri=1' '--enable-eri2=1' '--disable-unrolling' '--enable-generic-code' '--enable-contracted-ints' '--with-cartgauss-ordering=bagel'
+> '--with-max-am=4' '--with-eri3-max-am=6' '--with-eri2-max-am=6' '--enable-eri3=1' '-enable-eri=1' '--enable-eri2=1' '--disable-unrolling' '--enable-generic-code' '--enable-contracted-ints' '--with-cartgauss-ordering=bagel' '--disable-eri3-pure-sh' '--disable-eri2-pure-sh'
+
+Note that the last two flags above are not necessary if one uses only spherical basis sets.
 
 On the BAGEL side, you need to configure with
-> 'CXXFLAGS=-DLIBINT_INTERFACE -L/usr/local/libint/2.0.x-stable/lib -lint2'
+> 'CXXFLAGS=-DLIBINT_INTERFACE -L/usr/local/libint/2.x.y-stable/lib -lint2'
 
 You also need to have include paths (append the following to --with-include when you configure BAGEL)
-> -I/usr/local/libint/2.0.x-stable/include/libint2 -I/usr/local/libint/2.0.x-stable/include
+> -I/usr/local/libint/2.x.y-stable/include/libint2 -I/usr/local/libint/2.x.y-stable/include
 
-Latest LIBINT tested: 2.0.5 
-evaleev/libint@b676c9056646fcc1777c6f0456b2a9438f9d2729
+Latest LIBINT tested: 2.1.0 
+evaleev/libint@2db7f0f646f8995aa4c5718f94033ec3a6b080a7
