@@ -36,7 +36,7 @@ Useful configure options:
 > <strong>--with-libxc</strong>   turn on the interface to libxc.
 
 Here is an example (the release build on the Shiozaki group's cluster):
->../configure 'CXXFLAGS=-DNDEBUG -Wall -Wno-sign-compare -Wno-unused-function -Werror -O3 -mavx' '--with-mpi=mvapich' '--enable-mkl' '--with-include=-I/opt/intel/composerxe/mkl/include' '--enable-scalapack' '--enable-static' '-disable-shared'
+>../configure 'CXXFLAGS=-DNDEBUG -Wall -Wno-sign-compare -Wno-unused-local-typedefs -Wno-unused-function -Werror -O3 -mavx' '--with-mpi=mvapich' '--enable-mkl' '--with-include=-I/opt/intel/composerxe/mkl/include' '--enable-scalapack' '--enable-static' '-disable-shared'
 
 Finally you compile (or bake) BAGEL. This step can take some time.
 > make -j4<br />
