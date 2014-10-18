@@ -38,6 +38,8 @@ Useful configure options:
 Here is an example (the release build on the Shiozaki group's cluster):
 >../configure 'CXXFLAGS=-DNDEBUG -Wall -Wno-sign-compare -Wno-unused-local-typedefs -Wno-unused-function -Werror -O3 -mavx' '--with-mpi=mvapich' '--enable-mkl' '--with-include=-I/opt/intel/composerxe/mkl/include' '--enable-scalapack' '--enable-static' '-disable-shared'
 
+<b>It is absolutely important to specify "-DNDEBUG" for release builds</b>, since there are some assert statements in time critical codes that have to be stripped out.
+
 Finally you compile (or bake) BAGEL. This step can take some time.
 > make -j4<br />
 > make install (if you like to install it to system)
