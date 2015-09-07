@@ -1,9 +1,9 @@
 <h2>Prerequisite</h2>
-Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost >= 1.53. GCC complier >=4.8 or clang (but only on Linux so far). GNU Binutils is highly recommended for other utilities.<br />
-In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br /> 
+<strong>Libtool</strong>, <strong>Autoconf</strong>, <strong>Automake</strong>, <strong>BLAS</strong> and <strong>Lapack</strong> libraries, and <strong>boost</strong> >= 1.53. GCC complier >=4.8 or clang (but only on Linux so far). <strong>GNU Binutils</strong> is recommended for other utilities if you encounter a linker error.<br />
+In addition, <strong>Intel MKL</strong> is highly recommended. Note that MKL on Linux comes with an optimized <strong>scalapack</strong> library (and it is now free for academic users!). DFT calculations require <strong>libxc</strong>.<br /> 
 <br />
-On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools. Please be aware that there are some issues on Mavericks that prevent from using macports' boost. The quickest fix is to build boost from its source using gcc. Note in addition that one needs to fix-include cdefs.h as noted on http://trac.macports.org/ticket/41033.<br /><br />
-**Now CBLAS is required. The include path to cblas.h (or mkl_cblas.h) has to be included when you configure BAGEL.**<br /><br />
+On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost (type "sudo port install boost +gcc48"; make sure that boost is compiled with your gcc), and other tools.<br /><br />
+Furthermore the include path to cblas.h (or mkl_cblas.h) has to be included when you configure BAGEL. When MKL is used, it is path_to_mkl/include.<br /><br />
 
 
 <h2>Configure and Compile</h2>
