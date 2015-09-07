@@ -1,6 +1,6 @@
 <h2>Prerequisite</h2>
-Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost >= 1.53. GCC complier >=4.8 or clang (but only on Linux so far).<br />
-In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br />
+Libtool, Autoconf, Automake, BLAS and Lapack libraries, and boost >= 1.53. GCC complier >=4.8 or clang (but only on Linux so far). GNU Binutils is highly recommended for other utilities.<br />
+In addition, scalapack is recommended for parallel builds. Note that MKL on Linux comes with an optimized scalapack library. DFT calculations require libxc.<br /> 
 <br />
 On Mac, you need to install Xcode using App Store, and activate the command-line tools (Xcode->Preference->Downloads->Command Line Tools). Then install [macports](http://www.macports.org), followed by git, gcc4.8 (type "sudo port install gcc48"), boost, and other tools. Please be aware that there are some issues on Mavericks that prevent from using macports' boost. The quickest fix is to build boost from its source using gcc. Note in addition that one needs to fix-include cdefs.h as noted on http://trac.macports.org/ticket/41033.<br /><br />
 **Now CBLAS is required. The include path to cblas.h (or mkl_cblas.h) has to be included when you configure BAGEL.**<br /><br />
