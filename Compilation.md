@@ -55,7 +55,7 @@ You are set!
 
 <h2>Optional features</h2>
 <h3>LIBINT</h3>
-BAGEL can use [the LIBINT library](http://sourceforge.net/p/libint/home/) by Edward Valeev (Virginia Tech). Although BAGEL's ERI is competitive, LIBINT is more efficient for gradient integrals than the native code in BAGEL (due to our laziness!).
+BAGEL can use [the LIBINT library](https://github.com/evaleev/libint) by Edward Valeev (Virginia Tech). Although BAGEL's ERI is competitive, LIBINT is more efficient for gradient integrals than the native code in BAGEL (due to our laziness!).
 
 LIBINT should be compiled with following options (Please see [the Libint Wiki](https://github.com/evaleev/libint/wiki#wiki-bagel) for details). Note that you might need to specify library and include paths as well.
 > '--with-max-am=4' '--with-eri3-max-am=6' '--with-eri2-max-am=6' '--enable-eri3=1' '-enable-eri=1' '--enable-eri2=1' '--disable-unrolling' '--enable-generic-code' '--enable-contracted-ints' '--with-cartgauss-ordering=bagel' '--disable-eri3-pure-sh' '--disable-eri2-pure-sh'
@@ -68,5 +68,5 @@ On the BAGEL side, you need to configure with
 You also need to have include paths (append the following to --with-include when you configure BAGEL)
 > -I/usr/local/libint/2.x.y-stable/include/libint2 -I/usr/local/libint/2.x.y-stable/include
 
-Latest LIBINT tested: 2.1.0 beta2
-evaleev/libint@ffbce62c62451e423bfe9e4a115a3b2f250c6729 (July 2015)
+Latest LIBINT tested: 2.1.0 beta2<br />
+[evaleev/libint@3f1c16c158c3866ee6eb2d01ce371ca4019dccb2](https://github.com/evaleev/libint/commit/3f1c16c158c3866ee6eb2d01ce371ca4019dccb2) (Dec. 2015)
