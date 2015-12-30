@@ -25,9 +25,8 @@ then configure. Most likely old compilers won't work as bagel requires the C++11
 
 Most likely you need to add **'--with-include=-I/usr/path/to/cblas'**
 
-<b>If you are a developer</b>, please make sure that your code can be compiled with
+<b>If you are a developer</b>, please make sure that your code can be compiled with (Most of the -Wno-* is due to BOOST)
 >../configure 'CXXFLAGS=-Wall -Wextra -Wno-type-limits -Wno-deprecated-declarations -Wno-return-type -Wno-sign-compare -Wno-unused -Werror -O0 -g' 'LDFLAGS=-L/opt/local/lib -lblas -llapack'
-Most of the -Wno-* is due to BOOST.
 
 Useful configure options:
 > <strong>--with-mpi</strong>    turns on MPI (automatically detect mpicxx etc from PATH). Can specify your MPI implementation.<br />
